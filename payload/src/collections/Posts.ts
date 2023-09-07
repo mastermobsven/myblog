@@ -43,8 +43,14 @@ const Posts: CollectionConfig = {
     {
       name: 'title',
       type: 'text',
+      required: true,
       // localized fields are stored as keyed objects to represent each locale listed in the payload.config.ts. For example: { en: 'English', es: 'Espanol', ...etc }
       localized: true,
+    },
+    {
+      name: 'slug',
+      type: 'text',
+      required: true,
     },
     {
       name: 'excerpt',
@@ -68,6 +74,14 @@ const Posts: CollectionConfig = {
         elements: ['ol', 'ul', 'indent', 'relationship', 'upload', Video, HR],
       },
     ),
+    {
+      name: 'thumbnail',
+      type: 'upload',
+      relationTo: 'media',
+      admin: {
+        position: 'sidebar',
+      },
+    },
     {
       name: 'author',
       type: 'relationship',
