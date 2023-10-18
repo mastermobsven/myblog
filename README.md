@@ -13,7 +13,7 @@ Prerequired:
 To start try it,  you can clone this repository to your local computer
 
 ```
-git clone https://github.com/mastermobsven/MyBlog.git
+git clone https://github.com/mastermobsven/myblog.git
 ```
 
 ## Start running the Payload CMS
