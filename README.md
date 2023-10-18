@@ -1,4 +1,4 @@
-# IMPBLOG
+# MYBLOG
 Fullstack blog build with Next js 13 App Router and Payload CMS
 
 This is a fullstack blog built using the React js framework, Next js version 13 with App Router, and Payload headless CMS that uses MongoDB as the database.
@@ -13,7 +13,7 @@ Prerequired:
 To start try it,  you can clone this repository to your local computer
 
 ```
-git clone https://github.com/impfundev/MyBlog.git
+git clone https://github.com/mastermobsven/MyBlog.git
 ```
 
 ## Start running the Payload CMS
